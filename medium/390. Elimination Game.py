@@ -48,3 +48,5 @@ class Solution:
         return game(a,0)'''
 
         return 2 * (n // 2 + 1 - self.lastRemaining(n // 2))
+
+hjgkjg
