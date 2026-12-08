@@ -32,7 +32,3 @@ class Solution:
                 tail.next=new_node
                 tail=tail.next
         return head
-
-#Hello world4
-
-m,m
